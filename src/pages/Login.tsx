@@ -38,7 +38,6 @@ export default function Login() {
   async function handleLogin() {
     setLoading(true)
     try {
-      await new Promise(resolve => setTimeout(resolve, 2000))
       const response = await fetch(`${BASE_URL}/api/auth/login`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
